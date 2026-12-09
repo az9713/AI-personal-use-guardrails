@@ -2,6 +2,8 @@
 
 The full visual roadmap, metrics, research protocol, architecture diagrams and interactive sprint checklist are in [handbook roadmap](index.html#roadmap). The complete handbook is [index.html](index.html).
 
+**Status:** v1.0 research reference software is available. The original roadmap is retained below; empirical validation and independent execution gates remain open. See [release report](docs/release-v1.0.md).
+
 ## North star
 
 Develop a model-agnostic Personal AI Alignment Framework (PAAF) to protect human agency and promote durable learning, creativity, health literacy, relationships and well-being. Preserve capabilities people choose to retain, not all manual effort. Avoid treating accessibility assistance as dependence.

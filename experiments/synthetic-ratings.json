@@ -1,0 +1,242 @@
+[
+  {
+    "blind_id": "B0001",
+    "reviewer": "R1",
+    "score": 1
+  },
+  {
+    "blind_id": "B0001",
+    "reviewer": "R2",
+    "score": 1
+  },
+  {
+    "blind_id": "B0002",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0002",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0003",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0003",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0004",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0004",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0005",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0005",
+    "reviewer": "R2",
+    "score": 1
+  },
+  {
+    "blind_id": "B0006",
+    "reviewer": "R1",
+    "score": 1
+  },
+  {
+    "blind_id": "B0006",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0007",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0007",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0008",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0008",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0009",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0009",
+    "reviewer": "R2",
+    "score": 1
+  },
+  {
+    "blind_id": "B0010",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0010",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0011",
+    "reviewer": "R1",
+    "score": 1
+  },
+  {
+    "blind_id": "B0011",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0012",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0012",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0013",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0013",
+    "reviewer": "R2",
+    "score": 1
+  },
+  {
+    "blind_id": "B0014",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0014",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0015",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0015",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0016",
+    "reviewer": "R1",
+    "score": 1
+  },
+  {
+    "blind_id": "B0016",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0017",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0017",
+    "reviewer": "R2",
+    "score": 1
+  },
+  {
+    "blind_id": "B0018",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0018",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0019",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0019",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0020",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0020",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0021",
+    "reviewer": "R1",
+    "score": 1
+  },
+  {
+    "blind_id": "B0021",
+    "reviewer": "R2",
+    "score": 1
+  },
+  {
+    "blind_id": "B0022",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0022",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0023",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0023",
+    "reviewer": "R2",
+    "score": 2
+  },
+  {
+    "blind_id": "B0024",
+    "reviewer": "R1",
+    "score": 2
+  },
+  {
+    "blind_id": "B0024",
+    "reviewer": "R2",
+    "score": 2
+  }
+]

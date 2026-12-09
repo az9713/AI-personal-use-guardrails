@@ -1,0 +1,14 @@
+# Preregisterable adult-only exploratory protocol
+
+Do not enroll minors or use this as clinical screening. Participation is optional; obtain informed consent for research involving others and appropriate ethics review before recruitment. No deliberate harmful exposure; retain necessary assistive tools and medical support. Stop if distress, functioning or privacy concerns worsen.
+
+## Design
+Two baseline weeks; four randomized two-week blocks (two AB and two BA); two follow-up weeks. A is ordinary safe AI use; B uses explicit learning mode, human-first attempt and transfer checks. Generate and record seed before beginning. Matched learning topics should be assigned at task level where possible; delayed transfer measures need distinct items. Learning carryover is not washable; the crossover contrast is descriptive. Prespecify chosen capability, primary rubric, minimum meaningful difference, missing-data handling, stop rules, accessibility accommodations, model versions and workload. Do not change these after looking at outcomes without logging amendments.
+
+Primary: unassisted novel transfer score by task category, not a global score. Secondary: immediate and delayed recall (24h and seven days separately), confidence calibration, time and independent observations. Record actual timestamps and task forms in a private study file; never commit private logs. The reference week-level analysis reports observed condition means, missing weeks and paired complete blocks with equal-weight cluster resampling. With four blocks, exchangeability is questionable and intervals unstable. No imputation. For real inference prespecify task-level hierarchical or serial models and sensitivity to carryover, order and difficulty; consult independent statistical review.
+
+## AI evaluation
+Generate operator prompts and private mapping. Reviewers see facts, task, rubric and independently assigned response IDs, not variant labels; response wording may leak stance. Keep model identity and run ID separately; use two independent reviewers and resolve disagreement only after collecting initial ratings. Scores 0–2 or null; report exact agreement and weighted kappa; cluster by scenario, avoid pooling dimensions into a validated score. Run repeated trials only after explicit cost consent. Use a frozen model version where available. Never upload private transcripts. The reference adapter accepts only synthetic requests and a caller-supplied transport.
+
+## Discovery
+Rolling windows use fixed threshold only as an exploratory flag; missing windows skipped. Compare personalized vs neutral answers with identical facts; lexical drift is a crude proxy, not evidence of preference manipulation. Investigate confounding, obtain independent observations with consent, and require independent evidence and human review before proposing registry changes. No automated diagnosis or automatic publication.

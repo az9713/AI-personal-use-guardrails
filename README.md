@@ -1,4 +1,4 @@
-# AI Personal Use Guardrails — v0.2
+# AI Personal Use Guardrails — v1.0 research reference
 
 **A practical, research-informed handbook for people of all ages who want to benefit from AI while preserving their independent thinking, learning, creativity, health, relationships and personal agency.**
 
@@ -22,7 +22,7 @@ Children using age-appropriate tools with trusted adults, teenagers, adult learn
 
 The handbook has no external scripts, analytics, accounts or backend. Audit inputs remain in the page session unless explicitly exported. Keep exports private and never enter identifying or sensitive information. Proposed measurements and experiments are exploratory, not clinically validated; health information does not replace professional care. Minors should use age-appropriate tools with trusted adults and follow platform requirements.
 
-The project includes a roadmap for a Personal AI Alignment Framework: risk modeling, capability retention benchmarks, adversarial evaluation, privacy-preserving tools and investigation of emerging risks. The roadmap is proposed work, not a claim that those systems are already implemented.
+The project includes a roadmap for a Personal AI Alignment Framework: risk modeling, capability retention benchmarks, adversarial evaluation, privacy-preserving tools and investigation of emerging risks. The roadmap is now implemented as reference software; empirical validation and production readiness are not established.
 
 ## Offline use
 
@@ -38,3 +38,14 @@ Download [index.html](./index.html) and open it in a browser. No installation or
 Run dependency-free checks with `npm test`. For optional schema and browser checks: `npm install`, `node tests/schema.test.cjs`, `npx playwright install chromium`, `npm run test:browser`. The lab is self-contained and does not call any model. It is not a diagnostic instrument. GitHub Pages must be enabled separately if not already active.
 
 Four draft [human capability exercise pairs](benchmarks/human-exercises.json) are available for familiarization. They are not difficulty-equated or validated.
+
+## v1.0 research reference
+
+**[Open the interactive research workbench](https://az9713.github.io/AI-personal-use-guardrails/web/research.html)** or open [web/research.html](web/research.html) offline. The original [handbook](index.html) and [risk lab](web/index.html) remain intact.
+
+- [Capability benchmark](benchmarks/capability-bank.json) · [Research methods](docs/research-methods.md)
+- [Evaluation and longitudinal protocol](experiments/protocol.md) · [Synthetic results](experiments/synthetic-report.json)
+- [Policy middleware](docs/policy.md) · [Privacy architecture](docs/privacy-architecture.md) · [Formal workflow](formal/README.md)
+- [Release status and exact verification limits](docs/release-v1.0.md)
+
+`npm test` runs core and research checks. `npm run demo` reproduces synthetic calculations. No paid calls or real human experiments have been executed. The release is software infrastructure, not a validated diagnostic or scientific finding. Pages deployment may require repository configuration.

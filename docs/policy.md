@@ -1,0 +1,3 @@
+# Interaction middleware
+
+Select one of learning, delegation, research, reflection, health. The policy is inspectable; optional scaffolds can be overridden except the health boundary. Human decision ownership remains. The reference adapter accepts an explicit caller-provided asynchronous transport and synthetic prompt only, requires consent, reserves estimated cost and call count before invocation, and returns output for human review. Failed calls consume reservations deliberately. A caller must enforce real provider spend limits and supply a versioned model ID; estimates are not verified billing. No automatic external calls, credentials, or third-party interception. The offline workbench displays policy without invoking models.

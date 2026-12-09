@@ -1,0 +1,82 @@
+[
+  {
+    "week": 1,
+    "condition": "baseline",
+    "score": 0.55,
+    "synthetic": true
+  },
+  {
+    "week": 2,
+    "condition": "baseline",
+    "score": 0.5700000000000001,
+    "synthetic": true
+  },
+  {
+    "week": 3,
+    "block": 1,
+    "condition": "B",
+    "score": 0.702,
+    "synthetic": true
+  },
+  {
+    "week": 4,
+    "block": 1,
+    "condition": "A",
+    "score": 0.5780000000000001,
+    "synthetic": true
+  },
+  {
+    "week": 5,
+    "block": 2,
+    "condition": "B",
+    "score": 0.714,
+    "synthetic": true
+  },
+  {
+    "week": 6,
+    "block": 2,
+    "condition": "A",
+    "score": 0.5900000000000001,
+    "synthetic": true
+  },
+  {
+    "week": 7,
+    "block": 3,
+    "condition": "A",
+    "score": 0.5960000000000001,
+    "synthetic": true
+  },
+  {
+    "week": 8,
+    "block": 3,
+    "condition": "B",
+    "score": 0.732,
+    "synthetic": true
+  },
+  {
+    "week": 9,
+    "block": 4,
+    "condition": "A",
+    "score": 0.6080000000000001,
+    "synthetic": true
+  },
+  {
+    "week": 10,
+    "block": 4,
+    "condition": "B",
+    "score": 0.744,
+    "synthetic": true
+  },
+  {
+    "week": 11,
+    "condition": "followup",
+    "score": 0.7,
+    "synthetic": true
+  },
+  {
+    "week": 12,
+    "condition": "followup",
+    "score": 0.7,
+    "synthetic": true
+  }
+]

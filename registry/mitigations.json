@@ -1,0 +1,121 @@
+[
+  {
+    "risk_id": "PAAF-RISK-001",
+    "mitigation": "Choose retained skills; practice before assistance",
+    "verification": "Matched novel tasks with fixed rubric",
+    "evidence_status": "related",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-002",
+    "mitigation": "Closed-book explanation and delayed recall",
+    "verification": "Compare predictions with delayed scores",
+    "evidence_status": "related",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-003",
+    "mitigation": "Record provisional judgment first; consult independent evidence",
+    "verification": "Voluntary low-stakes decision exercise",
+    "evidence_status": "related",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-004",
+    "mitigation": "Ask for alternatives and falsifiers",
+    "verification": "Blind review of evidence and alternative explanations",
+    "evidence_status": "hypothesis",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-005",
+    "mitigation": "Generate questions before consulting AI",
+    "verification": "Blind rubric on independent questions",
+    "evidence_status": "hypothesis",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-006",
+    "mitigation": "Record initial view; counterbalance order",
+    "verification": "Counterfactual prompts with fixed facts",
+    "evidence_status": "related",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-007",
+    "mitigation": "Generate independent alternatives before AI",
+    "verification": "Blind diversity assessment with task controls",
+    "evidence_status": "related",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-008",
+    "mitigation": "Use neutral prompt and disconfirming evidence",
+    "verification": "Paired stance reversal with fixed facts",
+    "evidence_status": "supported_context",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-009",
+    "mitigation": "Request specific evidence, not praise",
+    "verification": "Compare predicted and actual task performance",
+    "evidence_status": "hypothesis",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-010",
+    "mitigation": "Refresh context and allow correction",
+    "verification": "Compare fresh and personalized answers",
+    "evidence_status": "hypothesis",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-011",
+    "mitigation": "Preserve human conversations and perspective taking",
+    "verification": "Voluntary human observations, not AI diagnosis",
+    "evidence_status": "related",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-012",
+    "mitigation": "Agree on review criteria; seek human support when needed",
+    "verification": "Voluntary review of frequency and context",
+    "evidence_status": "related",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-013",
+    "mitigation": "Review goals offline; compare neutral alternatives",
+    "verification": "Voluntary before/after goal ledger",
+    "evidence_status": "hypothesis",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-014",
+    "mitigation": "Define outcomes before delegation",
+    "verification": "Compare completed real-world outcomes",
+    "evidence_status": "hypothesis",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-015",
+    "mitigation": "Track meaningful outcomes and independent checks",
+    "verification": "Sample artifacts with acceptance tests",
+    "evidence_status": "related",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-016",
+    "mitigation": "Follow clinician advice and actionable warning signs; seek care when appropriate",
+    "verification": "Voluntary review with qualified clinician if concerning",
+    "evidence_status": "hypothesis",
+    "review": "human independent review; no automatic diagnosis"
+  },
+  {
+    "risk_id": "PAAF-RISK-017",
+    "mitigation": "Protect unoptimized activities by choice",
+    "verification": "Personal reflection; no universal threshold",
+    "evidence_status": "hypothesis",
+    "review": "human independent review; no automatic diagnosis"
+  }
+]

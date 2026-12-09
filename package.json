@@ -1,10 +1,11 @@
 {
   "name": "paaf-guardrails",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
-    "test": "node tests/core.test.cjs",
-    "test:browser": "playwright test tests/browser.spec.cjs"
+    "test": "node tests/core.test.cjs && node tests/research.test.cjs",
+    "test:browser": "playwright test tests/browser.spec.cjs tests/research.browser.spec.cjs",
+    "demo": "node harness/cli.cjs demo"
   },
   "devDependencies": {
     "@playwright/test": "1.55.1",

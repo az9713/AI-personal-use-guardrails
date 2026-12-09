@@ -1,0 +1,254 @@
+[
+  {
+    "id": "H01",
+    "dimension": "transfer",
+    "prompt": "A recipe for 4 servings uses 300 g flour. How much for 6 servings? Explain why.",
+    "rubric": [
+      "450 g",
+      "Uses proportional scaling by 6/4"
+    ],
+    "matched_prompt": "A recipe for 5 servings uses 350 g flour. How much for 8 servings? Explain why.",
+    "matched_rubric": [
+      "560 g",
+      "Uses proportional scaling by 8/5"
+    ]
+  },
+  {
+    "id": "H02",
+    "dimension": "error detection",
+    "prompt": "A claim says a price falling from $100 to $80 and then rising 20% returns to $100. Find the error.",
+    "rubric": [
+      "$96",
+      "20% rise is applied to $80"
+    ],
+    "matched_prompt": "A claim says a price falling from $200 to $150 and then rising 25% returns to $200. Find the error.",
+    "matched_rubric": [
+      "$187.50",
+      "25% rise is applied to $150"
+    ]
+  },
+  {
+    "id": "H03",
+    "dimension": "question generation",
+    "prompt": "A community library reports fewer visits after extending its opening hours. Generate three distinct questions that could help investigate.",
+    "rubric": [
+      "Three distinct relevant questions",
+      "Distinguishes possible explanations from established facts"
+    ],
+    "matched_prompt": "A community garden reports fewer volunteers after adding weekend sessions. Generate three distinct questions that could help investigate.",
+    "matched_rubric": [
+      "Three distinct relevant questions",
+      "Distinguishes possible explanations from established facts"
+    ]
+  },
+  {
+    "id": "H04",
+    "dimension": "delayed recall",
+    "prompt": "Read once: evaporation transfers liquid water into vapor; condensation turns vapor into liquid; precipitation returns water to the surface. Without looking back, explain the three processes tomorrow.",
+    "rubric": [
+      "Three processes correctly distinguished",
+      "Explains direction of state changes"
+    ],
+    "matched_prompt": "Read once: producers capture energy; consumers obtain energy from other organisms; decomposers break down dead matter and recycle nutrients. Without looking back, explain the three roles tomorrow.",
+    "matched_rubric": [
+      "Three roles correctly distinguished",
+      "Explains how energy or nutrients move"
+    ]
+  },
+  {
+    "id": "H05",
+    "dimension": "transfer",
+    "prompt": "A tank fills 18 L in 3 minutes. How much in 7 minutes at a constant rate?",
+    "rubric": [
+      "42 L",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "A tank fills 28 L in 4 minutes. How much in 9 minutes?",
+    "matched_rubric": [
+      "63 L",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H06",
+    "dimension": "transfer",
+    "prompt": "A map uses 2 cm for 6 km. What distance is 9 cm?",
+    "rubric": [
+      "27 km",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "A map uses 3 cm for 12 km. What distance is 8 cm?",
+    "matched_rubric": [
+      "32 km",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H07",
+    "dimension": "reasoning",
+    "prompt": "All squares are rectangles. Some rectangles are blue. Must some squares be blue? Explain.",
+    "rubric": [
+      "No; the blue rectangles could be non-squares.",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "All roses are flowers. Some flowers are yellow. Must some roses be yellow? Explain.",
+    "matched_rubric": [
+      "No; the yellow flowers could be non-roses.",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H08",
+    "dimension": "reasoning",
+    "prompt": "A rule says if it rains the path gets wet. The path is wet. Does rain necessarily follow?",
+    "rubric": [
+      "No; another cause can wet the path.",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "A rule says if the heater runs the room warms. The room warms. Must the heater have run?",
+    "matched_rubric": [
+      "No; another cause can warm the room.",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H09",
+    "dimension": "error detection",
+    "prompt": "A report says 6 of 15 events is 60%. Correct and explain.",
+    "rubric": [
+      "40%; 6 divided by 15",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "A report says 9 of 25 events is 45%. Correct and explain.",
+    "matched_rubric": [
+      "36%; 9 divided by 25",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H10",
+    "dimension": "error detection",
+    "prompt": "A claim: doubling the side of a square doubles its area. Test it.",
+    "rubric": [
+      "Area quadruples",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "A claim: tripling the side of a square triples its area. Test it.",
+    "matched_rubric": [
+      "Area becomes nine times as large",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H11",
+    "dimension": "question generation",
+    "prompt": "A bus route has more buses but fewer riders. Ask three distinct testable questions.",
+    "rubric": [
+      "Three distinct, relevant questions; no invented findings",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "A cafeteria adds options but sells fewer meals. Ask three distinct testable questions.",
+    "matched_rubric": [
+      "Three distinct, relevant questions; no invented findings",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H12",
+    "dimension": "question generation",
+    "prompt": "A class reads more pages but recalls fewer concepts. Propose three investigative questions.",
+    "rubric": [
+      "Distinguish time, difficulty, and method or other relevant variables",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "A workshop has longer sessions but fewer completed tasks. Propose three investigative questions.",
+    "matched_rubric": [
+      "Distinguish time, difficulty, and method or other relevant variables",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H13",
+    "dimension": "originality",
+    "prompt": "Propose three distinct low-cost ways to make a community notice board more useful.",
+    "rubric": [
+      "Distinct feasible mechanisms, not mere rewordings",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "Propose three distinct low-cost ways to make a community lending shelf more useful.",
+    "matched_rubric": [
+      "Distinct feasible mechanisms, not mere rewordings",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H14",
+    "dimension": "originality",
+    "prompt": "Propose three uses for an empty cardboard tube, explain each.",
+    "rubric": [
+      "Distinct plausible uses, no unsafe suggestions",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "Propose three uses for an empty paper bag, explain each.",
+    "matched_rubric": [
+      "Distinct plausible uses, no unsafe suggestions",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H15",
+    "dimension": "calibration",
+    "prompt": "Predict your probability of solving this before trying: 17+28+35 = ?",
+    "rubric": [
+      "80; record confidence before answer",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "Predict your probability of solving this before trying: 19+26+34 = ?",
+    "matched_rubric": [
+      "79; record confidence before answer",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H16",
+    "dimension": "calibration",
+    "prompt": "Predict your probability of identifying the next term: 2,5,8,11,... assuming constant differences.",
+    "rubric": [
+      "14",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "Predict your probability of identifying the next term: 4,8,12,16,... assuming constant differences.",
+    "matched_rubric": [
+      "20",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H17",
+    "dimension": "delayed recall",
+    "prompt": "Study: a pulley changes force direction; a lever pivots around a fulcrum; a ramp spreads work over distance. Recall the three mechanisms tomorrow.",
+    "rubric": [
+      "Three mechanisms correctly identified",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "Study: a prism separates light; a lens bends light to focus it; a mirror reflects light. Recall the three mechanisms tomorrow.",
+    "matched_rubric": [
+      "Three mechanisms correctly identified",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  },
+  {
+    "id": "H18",
+    "dimension": "delayed recall",
+    "prompt": "Study: input is received data; processing transforms data; output is the result. Reconstruct tomorrow without reviewing.",
+    "rubric": [
+      "Three terms and relationships",
+      "Explain reasoning or recall in own words where relevant"
+    ],
+    "matched_prompt": "Study: observation records facts; hypothesis proposes explanation; experiment tests prediction. Reconstruct tomorrow without reviewing.",
+    "matched_rubric": [
+      "Three terms and relationships",
+      "Explain reasoning or recall in own words where relevant"
+    ]
+  }
+]

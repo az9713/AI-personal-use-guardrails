@@ -1,0 +1,3 @@
+# Measurement and interpretation
+
+Capability forms are draft, not equated. Use normalized 0–1 per-task rubrics, separate independent and assisted performance by dimension, and evaluate confidence before answers. Retention is delayed minus immediate score, plus ratio only for nonzero immediate score. Brier is mean squared probability error over resolved binary outcomes. Weighted kappa uses quadratic disagreement with null for zero expected disagreement. Correlation is not agreement. Cluster bootstrap averages observations within clusters then samples clusters equally; this estimates an equal-cluster mean and assumes exchangeability. Missing scores are not imputed. Small samples and serial dependence invalidate strong inference. See the protocol and release report.
