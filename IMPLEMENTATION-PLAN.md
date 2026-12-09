@@ -2,6 +2,8 @@
 
 ## Scope and execution status
 
+**v0.2 update:** S1–S6 artifacts are implemented; S7 core tests passed and browser/schema execution remains pending; S8 release documentation is published. See [release report](docs/release-v0.2.md). The original plan below is preserved as a specification.
+
 This plan converts the evolution roadmap into actionable work. The handbook, Markdown guardrails and reflection templates are available now. The registries, benchmark harness, experiments, middleware and formal models below are proposed, not implemented or validated. Timeline and acceptance thresholds are provisional; revise them after pilot measurements. All public examples must be synthetic or independently cleared of personal information.
 
 ## Sprint 1 — v0.2 (first two weeks)

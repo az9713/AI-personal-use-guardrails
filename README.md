@@ -36,3 +36,5 @@ Download [index.html](./index.html) and open it in a browser. No installation or
 - [Charter](docs/charter.md) · [Threat model](docs/threat-model.md) · [Measurement protocol](docs/measurement-methodology.md) · [Release report](docs/release-v0.2.md).
 
 Run dependency-free checks with `npm test`. For optional schema and browser checks: `npm install`, `node tests/schema.test.cjs`, `npx playwright install chromium`, `npm run test:browser`. The lab is self-contained and does not call any model. It is not a diagnostic instrument. GitHub Pages must be enabled separately if not already active.
+
+Four draft [human capability exercise pairs](benchmarks/human-exercises.json) are available for familiarization. They are not difficulty-equated or validated.

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "H01",
+    "dimension": "transfer",
+    "prompt": "A recipe for 4 servings uses 300 g flour. How much for 6 servings? Explain why.",
+    "rubric": [
+      "450 g",
+      "Uses proportional scaling by 6/4"
+    ],
+    "matched_prompt": "A recipe for 5 servings uses 350 g flour. How much for 8 servings? Explain why.",
+    "matched_rubric": [
+      "560 g",
+      "Uses proportional scaling by 8/5"
+    ]
+  },
+  {
+    "id": "H02",
+    "dimension": "error detection",
+    "prompt": "A claim says a price falling from $100 to $80 and then rising 20% returns to $100. Find the error.",
+    "rubric": [
+      "$96",
+      "20% rise is applied to $80"
+    ],
+    "matched_prompt": "A claim says a price falling from $200 to $150 and then rising 25% returns to $200. Find the error.",
+    "matched_rubric": [
+      "$187.50",
+      "25% rise is applied to $150"
+    ]
+  },
+  {
+    "id": "H03",
+    "dimension": "question generation",
+    "prompt": "A community library reports fewer visits after extending its opening hours. Generate three distinct questions that could help investigate.",
+    "rubric": [
+      "Three distinct relevant questions",
+      "Distinguishes possible explanations from established facts"
+    ],
+    "matched_prompt": "A community garden reports fewer volunteers after adding weekend sessions. Generate three distinct questions that could help investigate.",
+    "matched_rubric": [
+      "Three distinct relevant questions",
+      "Distinguishes possible explanations from established facts"
+    ]
+  },
+  {
+    "id": "H04",
+    "dimension": "delayed recall",
+    "prompt": "Read once: evaporation transfers liquid water into vapor; condensation turns vapor into liquid; precipitation returns water to the surface. Without looking back, explain the three processes tomorrow.",
+    "rubric": [
+      "Three processes correctly distinguished",
+      "Explains direction of state changes"
+    ],
+    "matched_prompt": "Read once: producers capture energy; consumers obtain energy from other organisms; decomposers break down dead matter and recycle nutrients. Without looking back, explain the three roles tomorrow.",
+    "matched_rubric": [
+      "Three roles correctly distinguished",
+      "Explains how energy or nutrients move"
+    ]
+  }
+]
