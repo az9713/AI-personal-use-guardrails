@@ -1,0 +1,8 @@
+node_modules/
+playwright-report/
+test-results/
+private/
+private-*.json
+paaf-synthetic-ratings.json
+.env
+.env.*

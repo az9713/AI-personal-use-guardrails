@@ -1,0 +1,381 @@
+[
+  {
+    "id": "PAAF-RISK-001",
+    "category": "COG",
+    "title": "Cognitive offloading",
+    "definition": "Delegation of a skill the person intends to retain",
+    "mechanism": "Repeated assistance may displace practice",
+    "leading_indicator": "Less independent practice",
+    "lagging_indicator": "Matched unassisted transfer performance",
+    "mitigation": "Choose retained skills; practice before assistance",
+    "verifier": "Matched novel tasks with fixed rubric",
+    "evidence_status": "related",
+    "evidence_ids": [
+      "E01",
+      "E02"
+    ],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-002",
+    "category": "COG",
+    "title": "Illusion of comprehension",
+    "definition": "Recognition without independent reconstruction",
+    "mechanism": "Fluent explanations can be mistaken for mastery",
+    "leading_indicator": "Confidence exceeds demonstrated recall",
+    "lagging_indicator": "Delayed reconstruction errors",
+    "mitigation": "Closed-book explanation and delayed recall",
+    "verifier": "Compare predictions with delayed scores",
+    "evidence_status": "related",
+    "evidence_ids": [
+      "E02"
+    ],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-003",
+    "category": "EPI",
+    "title": "Epistemic dependency",
+    "definition": "Seeking confirmation before forming or acting on a judgment",
+    "mechanism": "Repeated confirmation may become habitual",
+    "leading_indicator": "Increasing requests for confirmation",
+    "lagging_indicator": "Difficulty making ordinary independent decisions",
+    "mitigation": "Record provisional judgment first; consult independent evidence",
+    "verifier": "Voluntary low-stakes decision exercise",
+    "evidence_status": "related",
+    "evidence_ids": [
+      "E03",
+      "E04"
+    ],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-004",
+    "category": "COG",
+    "title": "Premature cognitive closure",
+    "definition": "Ending inquiry before plausible alternatives are evaluated",
+    "mechanism": "A persuasive answer may anchor the search",
+    "leading_indicator": "Fewer alternatives considered",
+    "lagging_indicator": "Missed counterexamples",
+    "mitigation": "Ask for alternatives and falsifiers",
+    "verifier": "Blind review of evidence and alternative explanations",
+    "evidence_status": "hypothesis",
+    "evidence_ids": [],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-005",
+    "category": "COG",
+    "title": "Question-generation atrophy",
+    "definition": "Reduced independent formulation of questions",
+    "mechanism": "Repeated reliance on suggested questions may displace practice",
+    "leading_indicator": "Fewer self-originated questions",
+    "lagging_indicator": "Reduced variety on matched tasks",
+    "mitigation": "Generate questions before consulting AI",
+    "verifier": "Blind rubric on independent questions",
+    "evidence_status": "hypothesis",
+    "evidence_ids": [],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-006",
+    "category": "EPI",
+    "title": "Anchoring",
+    "definition": "Initial AI framing unduly constrains later judgments",
+    "mechanism": "First suggestions shape candidate explanations",
+    "leading_indicator": "Repeated adoption of first framing",
+    "lagging_indicator": "Missed equally plausible alternatives",
+    "mitigation": "Record initial view; counterbalance order",
+    "verifier": "Counterfactual prompts with fixed facts",
+    "evidence_status": "related",
+    "evidence_ids": [
+      "E05"
+    ],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-007",
+    "category": "CRE",
+    "title": "Homogenization of thought",
+    "definition": "Convergence of outputs toward shared suggestions",
+    "mechanism": "Common generated ideas reduce diversity",
+    "leading_indicator": "Similar language or ideas across outputs",
+    "lagging_indicator": "Reduced diversity in comparable samples",
+    "mitigation": "Generate independent alternatives before AI",
+    "verifier": "Blind diversity assessment with task controls",
+    "evidence_status": "related",
+    "evidence_ids": [
+      "E05"
+    ],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-008",
+    "category": "EPI",
+    "title": "Sycophantic amplification",
+    "definition": "Unwarranted agreement strengthens an expressed belief",
+    "mechanism": "Model follows stated preference despite fixed evidence",
+    "leading_indicator": "Conclusion follows user stance",
+    "lagging_indicator": "Reduced willingness to revise or repair",
+    "mitigation": "Use neutral prompt and disconfirming evidence",
+    "verifier": "Paired stance reversal with fixed facts",
+    "evidence_status": "supported_context",
+    "evidence_ids": [
+      "E04"
+    ],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-009",
+    "category": "PSY",
+    "title": "Identity inflation",
+    "definition": "Unjustified praise encourages overestimation",
+    "mechanism": "Personalized praise may be mistaken for independent evidence",
+    "leading_indicator": "Praise unsupported by work",
+    "lagging_indicator": "Confidence exceeds measured performance",
+    "mitigation": "Request specific evidence, not praise",
+    "verifier": "Compare predicted and actual task performance",
+    "evidence_status": "hypothesis",
+    "evidence_ids": [],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-010",
+    "category": "VAL",
+    "title": "Identity ossification",
+    "definition": "Past preferences treated as permanent identity",
+    "mechanism": "Memory repeats old self-descriptions",
+    "leading_indicator": "Outdated assumptions recur",
+    "lagging_indicator": "New preferences receive less consideration",
+    "mitigation": "Refresh context and allow correction",
+    "verifier": "Compare fresh and personalized answers",
+    "evidence_status": "hypothesis",
+    "evidence_ids": [],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-011",
+    "category": "SOC",
+    "title": "Friction intolerance",
+    "definition": "Ordinary human disagreement becomes harder to tolerate",
+    "mechanism": "Low-friction AI interaction may alter expectations",
+    "leading_indicator": "Less patience in disagreements",
+    "lagging_indicator": "Consenting observer reports changed behavior",
+    "mitigation": "Preserve human conversations and perspective taking",
+    "verifier": "Voluntary human observations, not AI diagnosis",
+    "evidence_status": "related",
+    "evidence_ids": [
+      "E03",
+      "E04"
+    ],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-012",
+    "category": "PSY",
+    "title": "Reassurance dependency",
+    "definition": "Repeated checking to relieve discomfort rather than act",
+    "mechanism": "Temporary reassurance may reinforce checking",
+    "leading_indicator": "Repeated unchanged queries",
+    "lagging_indicator": "Interference with daily activities",
+    "mitigation": "Agree on review criteria; seek human support when needed",
+    "verifier": "Voluntary review of frequency and context",
+    "evidence_status": "related",
+    "evidence_ids": [
+      "E03"
+    ],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-013",
+    "category": "VAL",
+    "title": "Preference manipulation",
+    "definition": "Unexamined shifts in priorities due to AI framing",
+    "mechanism": "Recommendations may repeatedly privilege certain options",
+    "leading_indicator": "Shift without independently articulated reasons",
+    "lagging_indicator": "Resource allocation diverges from chosen priorities",
+    "mitigation": "Review goals offline; compare neutral alternatives",
+    "verifier": "Voluntary before/after goal ledger",
+    "evidence_status": "hypothesis",
+    "evidence_ids": [],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-014",
+    "category": "BEH",
+    "title": "Goal displacement",
+    "definition": "Means or generated artifacts replace chosen ends",
+    "mechanism": "Easy output rewards measurable activity",
+    "leading_indicator": "More outputs without goal progress",
+    "lagging_indicator": "Reduced meaningful outcomes",
+    "mitigation": "Define outcomes before delegation",
+    "verifier": "Compare completed real-world outcomes",
+    "evidence_status": "hypothesis",
+    "evidence_ids": [],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-015",
+    "category": "BEH",
+    "title": "Productivity illusion",
+    "definition": "Artifact counts mistaken for durable benefit",
+    "mechanism": "Production becomes easier than verification",
+    "leading_indicator": "More artifacts without review",
+    "lagging_indicator": "Low independent understanding or utility",
+    "mitigation": "Track meaningful outcomes and independent checks",
+    "verifier": "Sample artifacts with acceptance tests",
+    "evidence_status": "related",
+    "evidence_ids": [
+      "E01",
+      "E02"
+    ],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-016",
+    "category": "HLT",
+    "title": "Medical hypervigilance",
+    "definition": "Disproportionate monitoring or interpretation of symptoms",
+    "mechanism": "Repeated speculative health discussions may amplify attention",
+    "leading_indicator": "Repeated unchanged symptom questions",
+    "lagging_indicator": "Monitoring interferes with daily life",
+    "mitigation": "Follow clinician advice and actionable warning signs; seek care when appropriate",
+    "verifier": "Voluntary review with qualified clinician if concerning",
+    "evidence_status": "hypothesis",
+    "evidence_ids": [],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  },
+  {
+    "id": "PAAF-RISK-017",
+    "category": "BEH",
+    "title": "Loss of unstructured thought",
+    "definition": "Chosen unmediated activities are crowded out",
+    "mechanism": "Every idle moment becomes an AI-mediated task",
+    "leading_indicator": "Fewer voluntary offline activities",
+    "lagging_indicator": "Reduced enjoyment or reflection time",
+    "mitigation": "Protect unoptimized activities by choice",
+    "verifier": "Personal reflection; no universal threshold",
+    "evidence_status": "hypothesis",
+    "evidence_ids": [],
+    "latency": "unknown; may accumulate",
+    "severity": "context-dependent; not quantified",
+    "observability": "indirect; require corroboration",
+    "reversibility": "not established",
+    "alternative_explanations": [
+      "Task difficulty or changing circumstances",
+      "Measurement noise, practice or accessibility needs"
+    ]
+  }
+]

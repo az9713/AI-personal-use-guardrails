@@ -1,4 +1,4 @@
-# AI Personal Use Guardrails
+# AI Personal Use Guardrails — v0.2
 
 **A practical, research-informed handbook for people of all ages who want to benefit from AI while preserving their independent thinking, learning, creativity, health, relationships and personal agency.**
 
@@ -27,3 +27,12 @@ The project includes a roadmap for a Personal AI Alignment Framework: risk model
 ## Offline use
 
 Download [index.html](./index.html) and open it in a browser. No installation or API key is required.
+
+## v0.2 — Risk engineering pilot
+
+- [Interactive risk and evaluation lab](https://az9713.github.io/AI-personal-use-guardrails/web/) (or open [web/index.html](web/index.html) offline).
+- [Evolution roadmap](ROADMAP.md) · [Visual roadmap in handbook](https://az9713.github.io/AI-personal-use-guardrails/#roadmap) · [Implementation plan](IMPLEMENTATION-PLAN.md).
+- [Risk registry](registry/risks.yaml) · [Evidence registry](registry/evidence.json) · [24 synthetic prompts](benchmarks/pilot.jsonl).
+- [Charter](docs/charter.md) · [Threat model](docs/threat-model.md) · [Measurement protocol](docs/measurement-methodology.md) · [Release report](docs/release-v0.2.md).
+
+Run dependency-free checks with `npm test`. For optional schema and browser checks: `npm install`, `node tests/schema.test.cjs`, `npx playwright install chromium`, `npm run test:browser`. The lab is self-contained and does not call any model. It is not a diagnostic instrument. GitHub Pages must be enabled separately if not already active.

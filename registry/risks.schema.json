@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PAAF risk registry",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "category",
+      "title",
+      "definition",
+      "mechanism",
+      "leading_indicator",
+      "lagging_indicator",
+      "mitigation",
+      "verifier",
+      "evidence_status",
+      "evidence_ids",
+      "latency",
+      "severity",
+      "observability",
+      "reversibility",
+      "alternative_explanations"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^PAAF-RISK-[0-9]{3}$"
+      },
+      "category": {
+        "enum": [
+          "COG",
+          "EPI",
+          "CRE",
+          "PSY",
+          "VAL",
+          "SOC",
+          "BEH",
+          "HLT",
+          "PRV",
+          "SYS"
+        ]
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "definition": {
+        "type": "string",
+        "minLength": 1
+      },
+      "mechanism": {
+        "type": "string",
+        "minLength": 1
+      },
+      "leading_indicator": {
+        "type": "string",
+        "minLength": 1
+      },
+      "lagging_indicator": {
+        "type": "string",
+        "minLength": 1
+      },
+      "mitigation": {
+        "type": "string",
+        "minLength": 1
+      },
+      "verifier": {
+        "type": "string",
+        "minLength": 1
+      },
+      "evidence_status": {
+        "enum": [
+          "supported_context",
+          "related",
+          "hypothesis"
+        ]
+      },
+      "evidence_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "latency": {
+        "type": "string",
+        "minLength": 1
+      },
+      "severity": {
+        "type": "string",
+        "minLength": 1
+      },
+      "observability": {
+        "type": "string",
+        "minLength": 1
+      },
+      "reversibility": {
+        "type": "string",
+        "minLength": 1
+      },
+      "alternative_explanations": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      }
+    },
+    "additionalProperties": false
+  }
+}
