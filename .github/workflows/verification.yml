@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -15,3 +15,22 @@ jobs:
       - run: node tests/schema.test.cjs
       - run: npx playwright install --with-deps chromium
       - run: npm run test:browser
+  formal:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download pinned TLC release
+        run: curl --fail --location --retry 3 -o "$RUNNER_TEMP/tla2tools.jar" https://github.com/tlaplus/tlaplus/releases/download/v1.7.4/tla2tools.jar
+      - name: Check publication and assessment invariants
+        working-directory: formal
+        run: java -cp "$RUNNER_TEMP/tla2tools.jar" tlc2.TLC -workers 2 -config GuardrailWorkflow.cfg GuardrailWorkflow.tla
+      - name: Broken publication must produce a counterexample
+        working-directory: formal
+        run: |
+          set +e
+          java -cp "$RUNNER_TEMP/tla2tools.jar" tlc2.TLC -workers 2 -config BrokenPublication.cfg BrokenPublication.tla > "$RUNNER_TEMP/broken-tlc.log" 2>&1
+          code=$?
+          set -e
+          cat "$RUNNER_TEMP/broken-tlc.log"
+          test "$code" -ne 0
+          grep -q 'Invariant PublicationIntegrity is violated' "$RUNNER_TEMP/broken-tlc.log"

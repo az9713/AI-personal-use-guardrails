@@ -23,3 +23,7 @@ The complete machine-readable results are in [synthetic report](../experiments/s
 ## Reproduce
 
 Run `npm test`, then `npm install`, `node tests/schema.test.cjs`, `npx playwright install chromium`, `npm run test:browser`. Run `node harness/cli.cjs demo` for synthetic results or `node harness/cli.cjs packets 42 private/packets` to generate separated operator/reviewer/manifest files locally. Use a local directory excluded by .gitignore. Run TLC separately with a locally installed tla2tools JAR: `java -cp tla2tools.jar tlc2.TLC -config formal/GuardrailWorkflow.cfg formal/GuardrailWorkflow.tla`.
+
+## First CI execution
+
+[Verification run 48239465667](https://github.com/az9713/AI-personal-use-guardrails/actions/runs/48239465667) confirmed the 14 original core and 30 research checks, including file/embedded parity, and risk/evidence JSON Schema validation. Browser installation failed before tests because ubuntu-latest selected Ubuntu 26.04, unsupported by pinned Playwright 1.55.1. The workflow is now pinned to Ubuntu 24.04, adds assessment schema fixtures, and checks both the correct and intentionally broken TLA+ workflows with pinned TLC v1.7.4. These follow-up results are pending at the time of this note. npm reported one moderate dependency advisory; the development dependencies are not used by the offline browser application. No claim of a fully green CI run is made here.
